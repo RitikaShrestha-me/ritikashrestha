@@ -20,7 +20,7 @@ export const PROFILE = {
 		github: "https://github.com/RitikaShrestha-me",
 		linkedin: "https://linkedin.com/in/ritikashrestha/",
 	},
-	portrait: { src: "/portrait.webp", alt: "Portrait of Ritika Shrestha" },
+	portrait: { src: "/portrait.png", alt: "Portrait of Ritika Shrestha" },
 	footer:
 		"Ritika Shrestha · Data science and AI · The demos on this page run in your browser. Data in the GLOF prototype is simulated.",
 } as const;
